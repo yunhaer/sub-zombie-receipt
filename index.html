@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>구독 좀비 &amp; 커피값 미래 영수증 생성기 | 10년·20년 복리 계산</title>
+<meta name="description" content="넷플릭스·유튜브 프리미엄·커피·안 가는 헬스장… 매달 조용히 새는 돈을 골라 담으면 1년·5년·10년·20년 뒤 얼마가 되는지 감열지 영수증으로 보여줍니다. 미래 영수증 PNG로 저장하고 공유하세요.">
+<meta name="keywords" content="구독 좀비,구독 계산기,커피값 계산기,기회비용 계산기,복리 계산기,미래 영수증,구독료 절약,커피값 모으기,배달비 계산,헬스장 회비">
+<meta name="author" content="구독 좀비 미래 영수증">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f766e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#06120f" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://yunhaer.com/sub-zombie-receipt/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M20 13h24v37l-4-3-4 3-4-3-4 3-4-3-4 3z' fill='%23fff'/%3E%3Crect x='25' y='22' width='14' height='3' rx='1.5' fill='%230f766e'/%3E%3Crect x='25' y='29' width='10' height='3' rx='1.5' fill='%230f766e'/%3E%3C/svg%3E">
+
+<!-- Open Graph / SNS 공유 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="구독 좀비 미래 영수증">
+<meta property="og:title" content="🧾 구독 좀비 &amp; 커피값 미래 영수증 생성기">
+<meta property="og:description" content="매달 새는 구독료·커피값, 10년 뒤 얼마였을까? 항목을 고르고 수익률을 움직이면 감열지 영수증으로 바로 보여드립니다. PNG 저장·공유 지원.">
+<meta property="og:image" content="https://yunhaer.com/sub-zombie-receipt/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="구독 좀비 &amp; 커피값 미래 영수증 생성기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://yunhaer.com/sub-zombie-receipt/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="🧾 구독 좀비 &amp; 커피값 미래 영수증 생성기">
+<meta name="twitter:description" content="매달 새는 돈을 골라 담으면 10년·20년 뒤 얼마가 되는지 영수증으로 보여드립니다.">
+<meta name="twitter:image" content="https://yunhaer.com/sub-zombie-receipt/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "구독 좀비 & 커피값 미래 영수증 생성기",
+      "url": "https://yunhaer.com/sub-zombie-receipt/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "inLanguage": "ko",
+      "description": "넷플릭스·유튜브 프리미엄·커피·헬스장 등 매달 새는 구독료와 습관 지출을 골라 담으면, 그 돈을 연 수익률로 불렸을 때 1년·5년·10년·20년 뒤 얼마가 되는지 감열지 영수증 스타일로 계산해 PNG로 저장할 수 있는 무료 도구.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "featureList": [
+        "구독·커피·편의점·헬스장 등 프리셋 원탭 선택과 직접 항목 추가",
+        "월 합계 기준 1년·5년·10년·20년 연 복리 기회비용 실시간 계산",
+        "예금 3% ~ S&P500 가정 8% ~ 직접 입력 수익률 슬라이더",
+        "감열지 영수증 디자인(톱니 테두리·바코드·주문번호·도장) 미리보기",
+        "고해상도 PNG 영수증 저장과 결과 텍스트 복사"
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "어떤 수익률을 넣어야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "예금 3%는 시중은행 예금 금리 수준, S&P500 장기 연평균 8%는 과거 수익률을 가정한 참고치입니다. 정답은 없으므로 3~8% 슬라이더를 움직여 보거나 직접 입력해 보세요. 미래 수익률은 누구도 보장할 수 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "복리는 어떻게 계산되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "매월 말 같은 금액을 적립하고 연 수익률을 12로 나눈 월 복리로 불린다고 가정합니다. 미래 가치 = 월 적립금 × (((1 + 연수익률÷12)^(12×기간) − 1) ÷ (연수익률÷12))입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "물가상승률은 반영되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "반영되지 않은 명목 금액입니다. 실질 가치를 보고 싶다면 수익률 칸에 '기대 수익률 − 물가상승률'을 뺀 값을 직접 넣어 보세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "프리셋에 없는 구독도 넣을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "직접 항목 추가에 이름과 월 금액을 입력하면 내 구독이 목록에 추가됩니다. 담긴 항목의 금액도 목록에서 바로 수정할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "영수증 PNG는 어디에 저장되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "브라우저가 이미지를 만들어 기기의 다운로드 폴더에 저장합니다. 입력한 값은 서버로 전송되지 않고 기기 안에서만 계산됩니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#eef4f2; --card:#ffffff; --text:#0c1a17; --soft:#324a44; --muted:#5b716b; --border:#d8e5e1;
+    --primary:#0f766e; --primary-2:#115e59; --primary-soft:#e0f2ef; --on-primary:#ffffff;
+    --accent:#f59e0b; --danger:#dc2626; --radius:18px;
+    --shadow:0 1px 2px rgba(8,30,26,.04), 0 10px 28px rgba(8,30,26,.07);
+    --header-bg:rgba(238,244,242,.88);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#06120f; --card:#0d1f1a; --text:#e8f4f0; --soft:#bcd4cd; --muted:#86a39b; --border:#1c352f;
+      --primary:#2dd4bf; --primary-2:#5eead4; --primary-soft:#0f2e29; --on-primary:#04211c;
+      --accent:#fbbf24; --danger:#f87171;
+      --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 30px rgba(0,0,0,.35);
+      --header-bg:rgba(6,18,15,.88);
+    }
+  }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+  body{
+    margin:0; background:var(--bg); color:var(--text); line-height:1.62;
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",system-ui,"Segoe UI",Roboto,sans-serif;
+    word-break:keep-all; overflow-wrap:anywhere; -webkit-tap-highlight-color:transparent;
+  }
+  .skip{ position:absolute; left:-9999px; top:0; background:var(--primary); color:var(--on-primary); padding:10px 14px; border-radius:0 0 10px 0; z-index:99; }
+  .skip:focus{ left:0; }
+  .wrap{ width:100%; max-width:720px; margin:0 auto; padding:0 16px; }
+  .site-header{ position:sticky; top:0; z-index:30; background:var(--header-bg); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--border); }
+  .header-inner{ display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:54px; }
+  .brand{ font-weight:800; font-size:.98rem; color:var(--text); text-decoration:none; letter-spacing:-.02em; min-width:0; }
+  .hdr-link{ font-size:.8rem; color:var(--primary); text-decoration:none; font-weight:700; white-space:nowrap; padding:8px 2px; }
+  main{ padding-bottom:8px; }
+  .hero{ padding:26px 2px 14px; }
+  .hero h1{ font-size:1.62rem; line-height:1.28; letter-spacing:-.035em; margin:0 0 8px; font-weight:900; }
+  .hero p{ margin:0; color:var(--muted); font-size:.93rem; }
+  .hero .badge-row{ display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+  .pill{ display:inline-flex; align-items:center; gap:4px; padding:5px 10px; border-radius:999px; background:var(--primary-soft); color:var(--primary); font-size:.76rem; font-weight:800; border:1px solid transparent; }
+  @media (prefers-color-scheme: dark){ .pill{ border-color:var(--border); } }
+  .card{ background:var(--card); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); padding:18px 16px; margin:14px 0; }
+  .card h2{ font-size:1.06rem; letter-spacing:-.03em; margin:0 0 4px; font-weight:800; }
+  .card h3{ font-size:.94rem; margin:18px 0 6px; letter-spacing:-.02em; }
+  .step-kicker{ display:inline-flex; align-items:center; justify-content:center; min-width:22px; height:22px; padding:0 6px; margin-right:6px; border-radius:7px; background:var(--primary); color:var(--on-primary); font-size:.74rem; font-weight:900; vertical-align:1px; }
+  .card .sub{ color:var(--muted); font-size:.84rem; margin:0 0 12px; }
+  /* ── 프리셋 칩 ── */
+  .preset-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .preset{ display:flex; align-items:center; gap:8px; width:100%; min-width:0; min-height:52px; padding:8px 10px; border-radius:13px; border:1.5px solid var(--border); background:var(--card); color:var(--text); cursor:pointer; text-align:left; font-family:inherit; transition:border-color .15s, background .15s, transform .08s; }
+  .preset:active{ transform:scale(.98); }
+  .preset .pe{ font-size:1.25rem; line-height:1; flex:0 0 auto; }
+  .preset .pt{ min-width:0; flex:1 1 auto; }
+  .preset .pn{ display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; font-size:.8rem; line-height:1.24; font-weight:700; letter-spacing:-.02em; }
+  .preset .pa{ display:block; font-size:.74rem; color:var(--muted); font-variant-numeric:tabular-nums; }
+  .preset .pcheck{ flex:0 0 auto; width:18px; height:18px; border-radius:50%; border:1.5px solid var(--border); display:inline-flex; align-items:center; justify-content:center; font-size:.68rem; color:transparent; }
+  .preset[aria-pressed="true"]{ border-color:var(--primary); background:var(--primary-soft); }
+  .preset[aria-pressed="true"] .pcheck{ background:var(--primary); border-color:var(--primary); color:var(--on-primary); }
+  /* ── 항목 목록 ── */
+  .item-list{ margin-top:12px; display:flex; flex-direction:column; gap:7px; }
+  .item-row{ display:flex; align-items:center; gap:8px; padding:7px 8px 7px 10px; border:1px solid var(--border); border-radius:12px; background:var(--bg); }
+  .item-row .ie{ font-size:1.05rem; flex:0 0 auto; }
+  .item-row .in{ flex:1 1 auto; min-width:0; font-size:.84rem; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .item-row .iwrap{ flex:0 0 auto; display:flex; align-items:center; gap:3px; }
+  .item-row input.item-amount{ width:104px; min-width:0; padding:6px 7px; border:1px solid var(--border); border-radius:8px; background:var(--card); color:var(--text); font:inherit; font-size:.84rem; text-align:right; font-variant-numeric:tabular-nums; }
+  .item-row .unit{ font-size:.74rem; color:var(--muted); }
+  .item-del{ flex:0 0 auto; width:30px; height:30px; border-radius:9px; border:1px solid var(--border); background:var(--card); color:var(--muted); font-size:1rem; line-height:1; cursor:pointer; font-family:inherit; }
+  .item-del:hover{ color:var(--danger); border-color:var(--danger); }
+  .empty-note{ margin:10px 0 0; padding:12px; text-align:center; color:var(--muted); font-size:.82rem; border:1px dashed var(--border); border-radius:12px; }
+  /* ── 직접 추가 ── */
+  .add-form{ display:grid; grid-template-columns:minmax(0,1fr) 108px auto; gap:8px; margin-top:12px; align-items:center; }
+  .add-form input{ width:100%; min-width:0; min-height:44px; padding:9px 10px; border:1px solid var(--border); border-radius:11px; background:var(--bg); color:var(--text); font:inherit; font-size:.86rem; }
+  .add-form input:focus, .item-row input:focus, .rate-num:focus{ outline:2px solid var(--primary); outline-offset:1px; }
+  .btn{ display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:44px; padding:10px 14px; border-radius:12px; border:1.5px solid transparent; font:inherit; font-size:.86rem; font-weight:800; letter-spacing:-.02em; cursor:pointer; text-decoration:none; transition:transform .08s, background .15s, border-color .15s; }
+  .btn:active{ transform:scale(.98); }
+  .btn-primary{ background:var(--primary); color:var(--on-primary); }
+  .btn-primary:hover{ background:var(--primary-2); }
+  .btn-soft{ background:var(--primary-soft); color:var(--primary); border-color:var(--border); }
+  .btn-outline{ background:var(--card); color:var(--text); border-color:var(--border); }
+  .btn-sm{ min-height:44px; padding:8px 12px; font-size:.8rem; }
+  /* ── 수익률 ── */
+  .rate-top{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin-bottom:6px; }
+  .rate-big{ font-size:1.5rem; font-weight:900; letter-spacing:-.03em; color:var(--primary); font-variant-numeric:tabular-nums; }
+  .rate-big small{ font-size:.8rem; color:var(--muted); font-weight:700; margin-left:4px; }
+  .rate-num-wrap{ display:flex; align-items:center; gap:4px; flex:0 0 auto; }
+  .rate-num{ width:72px; min-width:0; padding:7px 8px; border:1px solid var(--border); border-radius:10px; background:var(--bg); color:var(--text); font:inherit; font-size:.92rem; font-weight:800; text-align:right; font-variant-numeric:tabular-nums; }
+  input[type="range"]{ -webkit-appearance:none; appearance:none; width:100%; height:34px; background:transparent; margin:0; cursor:pointer; display:block; }
+  input[type="range"]::-webkit-slider-runnable-track{ height:8px; border-radius:999px; background:linear-gradient(90deg, #10b981 0%, #0f766e 45%, #f59e0b 100%); }
+  input[type="range"]::-moz-range-track{ height:8px; border-radius:999px; background:linear-gradient(90deg, #10b981 0%, #0f766e 45%, #f59e0b 100%); }
+  input[type="range"]::-webkit-slider-thumb{ -webkit-appearance:none; appearance:none; width:26px; height:26px; margin-top:-9px; border-radius:50%; background:#fff; border:3px solid var(--primary); box-shadow:0 2px 8px rgba(0,0,0,.22); }
+  input[type="range"]::-moz-range-thumb{ width:22px; height:22px; border-radius:50%; background:#fff; border:3px solid var(--primary); box-shadow:0 2px 8px rgba(0,0,0,.22); }
+  .rate-scale{ display:flex; justify-content:space-between; font-size:.72rem; color:var(--muted); padding:0 2px; font-variant-numeric:tabular-nums; }
+  .rate-chips{ display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  .mini-chip{ min-height:36px; padding:6px 11px; border-radius:999px; border:1.5px solid var(--border); background:var(--card); color:var(--soft); font:inherit; font-size:.78rem; font-weight:700; cursor:pointer; }
+  .mini-chip[aria-pressed="true"]{ border-color:var(--primary); background:var(--primary-soft); color:var(--primary); }
+  .rate-note{ margin:8px 0 0; font-size:.76rem; color:var(--muted); }
+  /* ── 결과 타일 ── */
+  .tiles{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; margin-top:16px; }
+  .tile{ border:1px solid var(--border); border-radius:14px; padding:12px 12px 11px; background:var(--bg); min-width:0; }
+  .tile.hl{ border-color:var(--primary); background:var(--primary-soft); }
+  .tile .ty{ font-size:.76rem; color:var(--muted); font-weight:800; letter-spacing:-.01em; display:flex; justify-content:space-between; align-items:center; gap:4px; }
+  .tile.hl .ty{ color:var(--primary); }
+  .tile .tv{ font-size:1.28rem; font-weight:900; letter-spacing:-.035em; margin-top:2px; font-variant-numeric:tabular-nums; line-height:1.25; }
+  .tile .ts{ font-size:.72rem; color:var(--muted); margin-top:3px; font-variant-numeric:tabular-nums; line-height:1.45; }
+  .tile .ts b{ color:var(--soft); font-weight:700; }
+  /* ── 영수증 ── */
+  .receipt-stage{ margin-top:16px; background:radial-gradient(120% 90% at 50% 0%, #163a33 0%, #0b211d 55%, #071512 100%); border-radius:18px; padding:20px 12px 24px; border:1px solid var(--border); }
+  .receipt{
+    --tooth:10px;
+    position:relative; width:100%; max-width:410px; margin:0 auto; background:#fbfaf2; color:#1b1a17;
+    padding:22px 16px 34px; border-radius:3px 3px 0 0;
+    font-family:"Noto Sans Mono CJK KR","D2Coding","IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    filter:drop-shadow(0 16px 26px rgba(0,0,0,.4));
+    -webkit-mask-image:conic-gradient(from -45deg at bottom, rgba(0,0,0,0), #000 1deg 89deg, rgba(0,0,0,0) 90deg), linear-gradient(#000 0 0);
+    -webkit-mask-position:bottom, top;
+    -webkit-mask-size:15px var(--tooth), 100% calc(100% - var(--tooth));
+    -webkit-mask-repeat:repeat-x, no-repeat;
+    mask-image:conic-gradient(from -45deg at bottom, rgba(0,0,0,0), #000 1deg 89deg, rgba(0,0,0,0) 90deg), linear-gradient(#000 0 0);
+    mask-position:bottom, top;
+    mask-size:15px var(--tooth), 100% calc(100% - var(--tooth));
+    mask-repeat:repeat-x, no-repeat;
+  }
+  .r-head{ text-align:center; padding-bottom:8px; }
+  .r-skull{ font-size:1.5rem; line-height:1; }
+  .r-title{ font-size:1.3rem; font-weight:900; letter-spacing:.32em; margin:4px 0 2px; text-indent:.32em; }
+  .r-sub{ font-size:.64rem; color:#57534e; letter-spacing:.05em; }
+  .r-meta{ display:flex; justify-content:space-between; gap:8px; font-size:.68rem; color:#44403c; padding:6px 0 4px; }
+  .r-meta b{ color:#1b1a17; }
+  .r-hr{ border-top:1.5px solid #1b1a17; margin:6px 0; }
+  .r-hr.dash{ border-top:1.5px dashed #44403c; }
+  .r-items{ padding:2px 0; }
+  .r-item{ display:flex; align-items:baseline; gap:4px; font-size:.8rem; line-height:1.35; padding:5px 0; }
+  .r-item .rin{ flex:0 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .r-item .rdots{ flex:1 1 auto; border-bottom:1.5px dotted #a8a29e; margin:0 3px; transform:translateY(-3px); min-width:8px; }
+  .r-item .ramt{ flex:0 0 auto; font-variant-numeric:tabular-nums; font-weight:700; }
+  .r-empty{ text-align:center; color:#78716c; font-size:.76rem; padding:10px 0; }
+  .r-row{ display:flex; justify-content:space-between; align-items:baseline; gap:8px; font-size:.8rem; padding:3px 0; }
+  .r-row span:last-child{ font-variant-numeric:tabular-nums; }
+  .r-total{ font-size:.98rem; font-weight:900; padding:4px 0; }
+  .r-caption{ display:flex; justify-content:space-between; align-items:baseline; gap:6px; font-size:.76rem; font-weight:800; margin:6px 0 2px; }
+  .r-caption small{ font-size:.62rem; color:#57534e; font-weight:500; }
+  .r-future{ padding:1px 0 3px; }
+  .r-frow{ display:flex; justify-content:space-between; align-items:baseline; gap:8px; padding:3px 2px; font-size:.8rem; font-variant-numeric:tabular-nums; border-radius:4px; }
+  .r-frow.big{ font-size:1rem; font-weight:900; background:rgba(245,158,11,.18); padding:4px 4px; margin:2px 0; }
+  .r-frow.big2{ font-size:.94rem; font-weight:900; color:#0f766e; }
+  .r-future-wrap{ position:relative; }
+  .r-stamp{
+    position:absolute; left:70px; top:50%; transform:translateY(-50%) rotate(-12deg); pointer-events:none; mix-blend-mode:multiply;
+    border:3px solid rgba(200,30,30,.8); border-radius:8px; padding:4px 7px 3px; text-align:center; color:rgba(200,30,30,.84);
+    box-shadow:inset 0 0 0 2px #fbfaf2, inset 0 0 0 3px rgba(200,30,30,.8);
+    line-height:1.14; white-space:nowrap;
+  }
+  .r-stamp small{ display:block; font-size:.38rem; letter-spacing:.12em; font-weight:700; }
+  .r-stamp span{ display:block; font-size:.78rem; font-weight:900; letter-spacing:.04em; font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; }
+  .r-barcode{ display:flex; justify-content:center; align-items:stretch; height:40px; width:78%; max-width:250px; margin:14px auto 4px; }
+  .r-barcode i{ display:block; height:100%; background:#1b1a17; }
+  .r-barcode-num{ text-align:center; font-size:.64rem; letter-spacing:.12em; color:#44403c; margin-bottom:10px; }
+  .r-foot{ text-align:center; font-size:.7rem; color:#44403c; line-height:1.6; border-top:1px dashed #44403c; padding-top:8px; }
+  .r-foot b{ color:#1b1a17; }
+  .r-url{ display:inline-block; font-size:.72rem; font-weight:800; color:#0f766e; margin-top:2px; }
+  .actions{ display:grid; grid-template-columns:1.25fr 1fr; gap:8px; margin-top:14px; }
+  .actions .btn{ min-height:52px; font-size:.9rem; }
+  .actions-note{ text-align:center; font-size:.73rem; color:var(--muted); margin:8px 0 0; }
+  /* ── 면책·가이드·FAQ ── */
+  .tool-disclaimer{ box-sizing:border-box; max-width:100%; margin:18px 0 0; padding:15px 16px; background:var(--card); border:1px solid var(--border); border-left:4px solid var(--primary); border-radius:var(--radius); box-shadow:var(--shadow); color:var(--text); font-size:.86rem; line-height:1.7; overflow-wrap:anywhere; word-break:keep-all; }
+  .tool-disclaimer h2{ margin:0 0 6px; font-size:.98rem; font-weight:800; letter-spacing:-.02em; }
+  .tool-disclaimer p{ margin:0 0 6px; font-size:.83rem; line-height:1.7; color:var(--muted); }
+  .tool-disclaimer p:last-child{ margin-bottom:0; }
+  .tool-disclaimer strong{ color:var(--text); font-weight:700; }
+  .tool-disclaimer .tool-disclaimer-main{ color:var(--text); }
+  .tool-disclaimer a{ color:var(--primary); text-decoration:underline; text-underline-offset:2px; }
+  .guide p, .guide li{ font-size:.86rem; color:var(--soft); }
+  .guide ul{ padding-left:20px; margin:6px 0 12px; }
+  .guide li{ margin:4px 0; }
+  .guide code{ font-size:.8em; background:var(--bg); border:1px solid var(--border); border-radius:6px; padding:1px 5px; }
+  .tbl-wrap{ width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; margin:8px 0 4px; border:1px solid var(--border); border-radius:12px; }
+  table.tbl{ width:100%; border-collapse:collapse; font-size:.78rem; min-width:0; }
+  table.tbl th, table.tbl td{ padding:8px 8px; text-align:right; border-bottom:1px solid var(--border); font-variant-numeric:tabular-nums; }
+  table.tbl th:first-child, table.tbl td:first-child{ text-align:left; font-weight:700; }
+  table.tbl thead th{ background:var(--bg); color:var(--muted); font-size:.72rem; font-weight:800; }
+  table.tbl tr:last-child td{ border-bottom:0; }
+  .faq details{ border:1px solid var(--border); border-radius:12px; padding:0 12px; margin:8px 0; background:var(--bg); }
+  .faq summary{ cursor:pointer; padding:12px 0; font-size:.87rem; font-weight:800; letter-spacing:-.02em; list-style:none; display:flex; gap:8px; align-items:flex-start; }
+  .faq summary::-webkit-details-marker{ display:none; }
+  .faq summary::before{ content:"Q"; flex:0 0 auto; width:20px; height:20px; border-radius:6px; background:var(--primary); color:var(--on-primary); font-size:.7rem; font-weight:900; display:inline-flex; align-items:center; justify-content:center; margin-top:2px; }
+  .faq details p{ margin:0 0 12px; font-size:.84rem; color:var(--soft); }
+  .site-footer{ margin-top:26px; border-top:1px solid var(--border); padding:18px 0 34px; }
+  .site-footer .disclaimer{ font-size:.78rem; color:var(--muted); margin:0 0 10px; line-height:1.7; }
+  .site-footer .disclaimer strong{ color:var(--text); }
+  .site-footer .meta{ display:flex; flex-direction:column; gap:5px; font-size:.76rem; color:var(--muted); }
+  .site-footer a{ color:var(--primary); text-decoration:none; }
+  .site-footer a:hover{ text-decoration:underline; }
+  #toast{ position:fixed; left:50%; bottom:24px; transform:translate(-50%, 16px); background:#0c1a17; color:#fff; padding:11px 16px; border-radius:999px; font-size:.82rem; font-weight:700; box-shadow:0 8px 24px rgba(0,0,0,.3); opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; z-index:60; max-width:calc(100vw - 32px); text-align:center; }
+  #toast.show{ opacity:1; transform:translate(-50%, 0); }
+  noscript .ns{ padding:14px; margin:14px 0; border:1px dashed var(--border); border-radius:12px; color:var(--muted); font-size:.85rem; }
+  @media (max-width:400px){
+    .hero h1{ font-size:1.46rem; }
+    .item-row input.item-amount{ width:92px; }
+    .add-form{ grid-template-columns:minmax(0,1fr) 96px auto; gap:6px; }
+    .r-title{ font-size:1.18rem; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{ transition:none !important; scroll-behavior:auto !important; }
+  }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#calc">도구로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">🧾 구독 좀비 미래 영수증</a>
+    <a class="hdr-link" href="https://yunhaer.com/" rel="noopener">↩ 전체 도구</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>🧾 구독 좀비 &amp; 커피값<br>미래 영수증 생성기</h1>
+    <p>매달 조용히 빠져나가는 돈, 10년 뒤에는 얼마였을까? 항목을 고르고 수익률을 움직이면 <strong>감열지 영수증</strong>으로 바로 보여드립니다.</p>
+    <div class="badge-row">
+      <span class="pill">☕ 커피값 포함</span>
+      <span class="pill">📈 1·5·10·20년 복리</span>
+      <span class="pill">🖼 PNG 저장</span>
+      <span class="pill">🔒 기기에서만 계산</span>
+    </div>
+  </section>
+
+  <!-- ══════════ 1. 항목 선택 ══════════ -->
+  <section class="card" id="calc" aria-labelledby="step1-title">
+    <h2 id="step1-title"><span class="step-kicker">1</span>새는 돈 골라 담기</h2>
+    <p class="sub">탭해서 담으면 아래 영수증에 바로 찍힙니다. 금액은 목록에서 고쳐도 됩니다.</p>
+    <div class="preset-grid" id="presetGrid" role="group" aria-label="구독·지출 프리셋"></div>
+
+    <div class="item-list" id="itemList" aria-live="polite"></div>
+    <p class="empty-note" id="emptyNote" hidden>아직 담은 항목이 없습니다. 위 프리셋을 탭하거나 아래에 직접 추가해 보세요.</p>
+
+    <form class="add-form" id="addForm" autocomplete="off">
+      <input type="text" id="customName" maxlength="24" placeholder="직접 항목 (예: 구독료)" aria-label="직접 추가할 항목 이름">
+      <input type="number" id="customAmount" min="0" max="100000000" step="100" inputmode="numeric" placeholder="월 금액(원)" aria-label="직접 추가할 월 금액(원)">
+      <button type="submit" class="btn btn-soft btn-sm" id="addBtn">＋ 추가</button>
+    </form>
+  </section>
+
+  <!-- ══════════ 2. 수익률 ══════════ -->
+  <section class="card" aria-labelledby="step2-title">
+    <h2 id="step2-title"><span class="step-kicker">2</span>이 돈이 불렸다면?</h2>
+    <p class="sub">매월 말 적립·월 복리 가정. 예금 3%부터 S&amp;P500 장기 가정 8%까지 움직여 보세요.</p>
+    <div class="rate-top">
+      <div class="rate-big" id="rateBig">연 6.0%<small>가정 수익률</small></div>
+      <div class="rate-num-wrap">
+        <input type="number" class="rate-num" id="rateNum" min="0" max="20" step="0.1" value="6" inputmode="decimal" aria-label="연 수익률 직접 입력(%)">
+        <span style="font-size:.82rem;color:var(--muted);font-weight:800;">%</span>
+      </div>
+    </div>
+    <input type="range" id="rateSlider" min="3" max="8" step="0.1" value="6" aria-label="연 수익률 슬라이더 (3%에서 8%)">
+    <div class="rate-scale"><span>3% 예금</span><span>5.5%</span><span>8% S&amp;P500 가정</span></div>
+    <div class="rate-chips" role="group" aria-label="수익률 빠른 선택">
+      <button type="button" class="mini-chip" data-rate="3">🏦 예금 3%</button>
+      <button type="button" class="mini-chip" data-rate="6">📈 6%</button>
+      <button type="button" class="mini-chip" data-rate="8">🇺🇸 S&amp;P500 가정 8%</button>
+    </div>
+    <p class="rate-note">※ 직접 입력은 0~20%까지 가능합니다. 슬라이더는 3~8% 구간을 오갑니다.</p>
+
+    <div class="tiles" id="tiles">
+      <div class="tile" data-year="1"><div class="ty"><span>1년 뒤</span></div><div class="tv" id="tv1">—</div><div class="ts" id="ts1">원금 —</div></div>
+      <div class="tile" data-year="5"><div class="ty"><span>5년 뒤</span></div><div class="tv" id="tv5">—</div><div class="ts" id="ts5">원금 —</div></div>
+      <div class="tile hl" data-year="10"><div class="ty"><span>10년 뒤</span></div><div class="tv" id="tv10">—</div><div class="ts" id="ts10">원금 —</div></div>
+      <div class="tile" data-year="20"><div class="ty"><span>20년 뒤</span></div><div class="tv" id="tv20">—</div><div class="ts" id="ts20">원금 —</div></div>
+    </div>
+  </section>
+
+  <!-- ══════════ 3. 영수증 ══════════ -->
+  <section class="card" aria-labelledby="step3-title">
+    <h2 id="step3-title"><span class="step-kicker">3</span>미래 영수증 발행</h2>
+    <p class="sub">마음에 들면 PNG로 저장해 SNS·단톡방에 공유해 보세요.</p>
+
+    <div class="receipt-stage">
+      <div class="receipt" id="receiptPaper" aria-label="미래 영수증 미리보기">
+        <div class="r-head">
+          <div class="r-skull" aria-hidden="true">☠</div>
+          <div class="r-title">미래영수증</div>
+          <div class="r-sub">SUB-ZOMBIE RECEIPT · 발행처: 미래의 나</div>
+        </div>
+        <div class="r-meta">
+          <span>주문번호 <b id="rOrder">SZ-0000-00000</b></span>
+          <span id="rDate">2026-00-00 00:00</span>
+        </div>
+        <div class="r-hr"></div>
+        <div class="r-items" id="rItems"></div>
+        <div class="r-hr"></div>
+        <div class="r-row r-total"><span>월 합계</span><span id="rTotal">0원</span></div>
+        <div class="r-hr dash"></div>
+        <div class="r-caption"><span>놓친 미래 자산</span><small id="rRateCap">연 6% 복리 가정</small></div>
+        <div class="r-future-wrap">
+          <div class="r-future" id="rFuture"></div>
+          <div class="r-stamp" aria-hidden="true"><small>MISSED FUTURE</small><span>놓친<br>미래 자산</span></div>
+        </div>
+        <div class="r-hr dash"></div>
+        <div class="r-row"><span>10년 원금</span><span id="rPrincipal">0원</span></div>
+        <div class="r-row"><span>10년 놓친 수익</span><span id="rGain">0원</span></div>
+        <div class="r-barcode" id="rBarcode" aria-hidden="true"></div>
+        <div class="r-barcode-num" id="rBarcodeNum">* SZ-0000-00000 *</div>
+        <div class="r-foot">이 영수증은 <b>미래의 당신</b>이 발행했습니다.<br>지금 알면, 아낄 수 있습니다.<br><span class="r-url">yunhaer.com/sub-zombie-receipt</span></div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="savePngBtn">🖼 PNG 영수증 저장</button>
+      <button type="button" class="btn btn-outline" id="copyBtn">📋 결과 복사</button>
+    </div>
+    <p class="actions-note">PNG는 고해상도(1440px 폭)로 저장됩니다 · 입력값은 어디에도 전송되지 않아요</p>
+  </section>
+
+  <noscript><div class="ns">이 도구는 자바스크립트로 계산합니다. 브라우저에서 자바스크립트를 켜면 미래 영수증이 실시간으로 만들어집니다.</div></noscript>
+
+  <!-- ══════════ 면책·출처 ══════════ -->
+  <section class="tool-disclaimer" id="tool-disclaimer" aria-label="면책 안내 및 공식 출처">
+    <h2>면책 안내 · 공식 출처</h2>
+    <p class="tool-disclaimer-main"><strong>이 영수증은 가정치 기반 단순 복리 시뮬레이션(참고)이며, 특정 상품·지수의 수익률을 보장하지 않습니다.</strong> 미래의 실제 수익률·물가·세금은 달라질 수 있으니 투자 판단 전에 반드시 공식 기관과 전문가의 정보를 확인하세요.</p>
+    <p class="tool-disclaimer-src"><strong>공식 출처</strong> — <a href="https://fine.fss.or.kr/" target="_blank" rel="noopener">금융감독원 파인</a>(금융상품·금리 정보) · <a href="https://www.bok.or.kr/" target="_blank" rel="noopener">한국은행</a>(기준금리·경제통계) · <a href="https://www.consumer.go.kr/" target="_blank" rel="noopener">소비자24</a>(구독·소비자 정보) · <a href="https://www.law.go.kr/" target="_blank" rel="noopener">법제처 국가법령정보센터</a></p>
+    <p class="tool-disclaimer-note">영수증의 '놓친 미래 자산'은 실제 손실이 아니라, 그 돈을 투자했다면 얻었을 수 있는 가정상 기회비용입니다.</p>
+  </section>
+
+  <!-- ══════════ 가이드 ══════════ -->
+  <section class="card guide" id="guide">
+    <h2>구독 좀비 미래 영수증 사용법</h2>
+    <p>“한 달에 커피 10만 원, 넷플릭스 1만 원”은 작게 느껴지지만, 10년을 월 복리로 굴리면 수천만 원이 됩니다. 이 도구는 그 숫자를 <strong>누가 봐도 바로 이해되는 영수증</strong>으로 바꿔 줍니다.</p>
+    <ul>
+      <li><strong>1단계 — 새는 돈 담기.</strong> 넷플릭스·유튜브 프리미엄·쿠팡 와우·배달앱 멤버십·커피·편의점·안 가는 헬스장·음악 구독 프리셋을 탭해 고르고, 없는 항목은 이름과 월 금액으로 직접 추가합니다. 담긴 항목의 금액은 목록에서 바로 고칠 수 있습니다.</li>
+      <li><strong>2단계 — 수익률 움직이기.</strong> 슬라이더로 연 3%(예금)~8%(S&amp;P500 장기 가정) 사이를 오가거나 0~20% 사이 값을 직접 입력합니다. 매월 말 적립·월 복리 가정입니다.</li>
+      <li><strong>3단계 — 영수증 저장·공유.</strong> 미리보기와 같은 내용이 고해상도 PNG로 저장됩니다. 결과 복사 버튼으로 한 줄 요약을 단톡방에 붙여 넣어도 좋습니다.</li>
+    </ul>
+
+    <h3>계산 공식</h3>
+    <ul>
+      <li>미래 가치 <code>FV = M × (((1 + r/12)^(12t) − 1) ÷ (r/12))</code> — M은 월 적립금, r은 연 수익률, t는 기간(년). 매월 말 적립, 월 복리 가정.</li>
+      <li>원금 = <code>M × 12 × t</code></li>
+      <li>놓친 미래 자산(수익) = <code>FV − 원금</code></li>
+      <li>r = 0이면 <code>FV = M × 12 × t</code></li>
+    </ul>
+
+    <h3>실전 예시 — 월 223,400원이 새고 있다면</h3>
+    <p>넷플릭스 13,500원 + 유튜브 프리미엄 14,900원 + 커피 한 잔/일 135,000원 + 안 가는 헬스장 60,000원 = <strong>월 223,400원</strong>.</p>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead>
+          <tr><th scope="col">기간</th><th scope="col">연 3%</th><th scope="col">연 6%</th><th scope="col">연 8%</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1년 뒤</td><td>2,717,970원</td><td>2,755,765원</td><td>2,781,313원</td></tr>
+          <tr><td>5년 뒤</td><td>14,442,076원</td><td>15,586,625원</td><td>16,414,730원</td></tr>
+          <tr><td>10년 뒤</td><td>31,218,233원</td><td>36,610,646원</td><td>40,870,144원</td></tr>
+          <tr><td>20년 뒤</td><td>73,342,666원</td><td>103,219,936원</td><td>131,587,161원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.78rem;color:var(--muted);">20년 원금 합계는 5,361만 원 — 연 6% 가정이면 이 중 약 4,960만 원이 ‘놓친 수익’입니다.</p>
+  </section>
+
+  <!-- ══════════ FAQ ══════════ -->
+  <section class="card faq" id="faq">
+    <h2>자주 묻는 질문</h2>
+    <details open>
+      <summary>어떤 수익률을 넣어야 하나요?</summary>
+      <p>예금 3%는 시중은행 예금 금리 수준, S&amp;P500 장기 연평균 8%는 과거 수익률을 가정한 참고치입니다. 정답은 없으므로 3~8% 슬라이더를 움직여 보거나 직접 입력해 보세요. 미래 수익률은 누구도 보장할 수 없습니다.</p>
+    </details>
+    <details>
+      <summary>복리는 어떻게 계산되나요?</summary>
+      <p>매월 말 같은 금액을 적립하고 연 수익률을 12로 나눈 월 복리로 불린다고 가정합니다. 미래 가치 = 월 적립금 × (((1 + 연수익률÷12)^(12×기간) − 1) ÷ (연수익률÷12))입니다.</p>
+    </details>
+    <details>
+      <summary>물가상승률은 반영되나요?</summary>
+      <p>반영되지 않은 명목 금액입니다. 실질 가치를 보고 싶다면 수익률 칸에 '기대 수익률 − 물가상승률'을 뺀 값을 직접 넣어 보세요.</p>
+    </details>
+    <details>
+      <summary>프리셋에 없는 구독도 넣을 수 있나요?</summary>
+      <p>직접 항목 추가에 이름과 월 금액을 입력하면 내 구독이 목록에 추가됩니다. 담긴 항목의 금액도 목록에서 바로 수정할 수 있습니다.</p>
+    </details>
+    <details>
+      <summary>영수증 PNG는 어디에 저장되나요?</summary>
+      <p>브라우저가 이미지를 만들어 기기의 다운로드 폴더에 저장합니다. 입력한 값은 서버로 전송되지 않고 기기 안에서만 계산됩니다.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer">
+      <strong>면책 안내</strong> — 이 페이지는 가정치 기반 단순 복리 시뮬레이션 참고용 도구이며 투자 권유가 아닙니다. 특정 투자 수익률을 보장하지 않으며 실제 수익률·물가·세금에 따라 결과가 달라집니다. 투자 판단과 그 결과에 대한 책임은 투자자 본인에게 있습니다.
+    </p>
+    <div class="meta">
+      <span>© 2026 구독 좀비 미래 영수증 · 문의 <a href="mailto:contact@yunhaer.com">contact@yunhaer.com</a></span>
+      <span><a href="./privacy.html">개인정보처리방침</a> · <a href="#top">맨 위로</a> · <a href="https://yunhaer.com/stock-reality-card/" rel="noopener">물린 주식 현실 자각 카드</a> · <a href="https://yunhaer.com/life-choice-scale/" rel="noopener">인생 선택 저울</a> · <a href="https://yunhaer.com/" rel="noopener">전체 도구 모음</a></span>
+      <span>입력값은 브라우저에서만 계산됩니다</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var PRESETS = [
+    { id:'netflix',  emoji:'🎬', name:'넷플릭스',        amount:13500 },
+    { id:'yt',       emoji:'▶️', name:'유튜브 프리미엄',  amount:14900 },
+    { id:'wow',      emoji:'📦', name:'쿠팡 와우 멤버십', amount:7890 },
+    { id:'delivery', emoji:'🛵', name:'배달앱 멤버십',   amount:4900 },
+    { id:'coffee',   emoji:'☕', name:'커피 한 잔/일',   amount:135000 },
+    { id:'cvs',      emoji:'🍪', name:'편의점 군것질', amount:50000 },
+    { id:'gym',      emoji:'🏋️', name:'안 가는 헬스장',  amount:60000 },
+    { id:'music',    emoji:'🎧', name:'음악 스트리밍',   amount:10900 },
+    { id:'ott2',     emoji:'📺', name:'OTT 하나 더',     amount:12000 }
+  ];
+
+  var YEARS = [1, 5, 10, 20];
+  var state = {
+    rate: 6.0,
+    items: [
+      { id:'netflix', emoji:'🎬', name:'넷플릭스', amount:13500 },
+      { id:'yt',      emoji:'▶️', name:'유튜브 프리미엄', amount:14900 },
+      { id:'coffee',  emoji:'☕', name:'커피 한 잔/일', amount:135000 },
+      { id:'gym',     emoji:'🏋️', name:'안 가는 헬스장', amount:60000 }
+    ]
+  };
+  var customSeq = 1;
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+  function num(v, fallback){
+    var n = parseFloat(String(v).replace(/[^0-9.\-]/g,''));
+    if (!isFinite(n)) return (fallback === undefined ? 0 : fallback);
+    return n;
+  }
+  function fmtWon(n){
+    n = Math.round(isFinite(n) ? n : 0);
+    return n.toLocaleString('ko-KR') + '원';
+  }
+  function manWon(n){
+    n = Math.round(isFinite(n) ? n : 0);
+    var sign = n < 0 ? '-' : ''; n = Math.abs(n);
+    if (n >= 100000000){
+      var eok = Math.floor(n/100000000), man = Math.round((n%100000000)/10000);
+      return sign + eok.toLocaleString('ko-KR') + '억' + (man ? ' ' + man.toLocaleString('ko-KR') + '만' : '') + ' 원';
+    }
+    if (n >= 10000) return sign + Math.round(n/10000).toLocaleString('ko-KR') + '만 원';
+    return sign + n.toLocaleString('ko-KR') + '원';
+  }
+
+  /* ── 순수 계산 함수 ── */
+  function fvMonthly(monthly, annualRatePct, years){
+    var i = annualRatePct / 100 / 12;
+    var n = years * 12;
+    if (monthly <= 0 || years <= 0) return 0;
+    if (Math.abs(i) < 1e-12) return monthly * n;
+    return monthly * (Math.pow(1 + i, n) - 1) / i;
+  }
+  function calcAll(){
+    var total = 0, i;
+    for (i = 0; i < state.items.length; i++) total += (state.items[i].amount || 0);
+    var rate = state.rate;
+    var rows = [];
+    for (i = 0; i < YEARS.length; i++){
+      var y = YEARS[i];
+      var fv = fvMonthly(total, rate, y);
+      var principal = total * 12 * y;
+      rows.push({ year:y, fv:fv, principal:principal, gain:fv - principal });
+    }
+    return { items: state.items, total: total, rate: rate, rows: rows };
+  }
+  function todayStr(d){
+    d = d || new Date();
+    function p(x){ return (x < 10 ? '0' : '') + x; }
+    return d.getFullYear() + '-' + p(d.getMonth()+1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+  }
+  function orderNumber(total, d){
+    d = d || new Date();
+    function p(x){ return (x < 10 ? '0' : '') + x; }
+    var tail = String(Math.round(total) % 100000);
+    while (tail.length < 5) tail = '0' + tail;
+    return 'SZ-' + p(d.getMonth()+1) + p(d.getDate()) + '-' + tail;
+  }
+  function barsFromSeed(seed, count){
+    var s = (seed >>> 0) || 1;
+    var out = [], i;
+    for (i = 0; i < count; i++){
+      s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+      var w = 1 + ((s >>> 27) % 3);
+      var g = 1 + ((s >>> 21) % 3);
+      out.push([w, g]);
+    }
+    return out;
+  }
+  function seedFromOrder(ord){
+    var s = 7, i;
+    for (i = 0; i < ord.length; i++) s = (Math.imul(s, 31) + ord.charCodeAt(i)) >>> 0;
+    return s;
+  }
+  function fmtRate(r){
+    var v = Math.round(r * 10) / 10;
+    return (Math.abs(v - Math.round(v)) < 1e-9 ? String(Math.round(v)) : v.toFixed(1));
+  }
+
+  /* ── 복사용 텍스트 ── */
+  function buildCopyText(){
+    var c = calcAll();
+    var names = [], i;
+    for (i = 0; i < c.items.length && i < 3; i++) names.push(c.items[i].name);
+    var more = c.items.length > 3 ? ' 외 ' + (c.items.length - 3) + '개' : '';
+    var r10 = c.rows[2];
+    var label = c.items.length ? '[' + names.join('·') + more + '] ' : '[항목 없음] ';
+    return '🧾 ' + label + '월 ' + fmtWon(c.total) + ' 새는 돈 → 연 ' + fmtRate(c.rate) + '% 복리면 10년 뒤 ' + manWon(r10.fv) + ' (원금 ' + manWon(r10.principal) + '·놓친 수익 ' + manWon(r10.gain) + ') · yunhaer.com/sub-zombie-receipt';
+  }
+
+  /* ── DOM 렌더 ── */
+  function renderPresets(){
+    var grid = $('presetGrid');
+    if (!grid.dataset.ready){
+      var html = '', i;
+      for (i = 0; i < PRESETS.length; i++){
+        var p = PRESETS[i];
+        html += '<button type="button" class="preset" data-preset="' + p.id + '" aria-pressed="false">'
+          + '<span class="pe" aria-hidden="true">' + p.emoji + '</span>'
+          + '<span class="pt"><span class="pn">' + esc(p.name) + '</span><span class="pa">' + fmtWon(p.amount) + '/월</span></span>'
+          + '<span class="pcheck" aria-hidden="true">✓</span></button>';
+      }
+      grid.innerHTML = html;
+      grid.dataset.ready = '1';
+      grid.addEventListener('click', function(ev){
+        var btn = ev.target.closest ? ev.target.closest('button[data-preset]') : null;
+        if (!btn) return;
+        togglePreset(btn.getAttribute('data-preset'));
+      });
+    }
+    var buttons = grid.querySelectorAll('button[data-preset]');
+    for (var j = 0; j < buttons.length; j++){
+      var id = buttons[j].getAttribute('data-preset');
+      var on = false;
+      for (var k = 0; k < state.items.length; k++) if (state.items[k].id === id) on = true;
+      buttons[j].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+  }
+  function togglePreset(id){
+    var idx = -1, i;
+    for (i = 0; i < state.items.length; i++) if (state.items[i].id === id) idx = i;
+    if (idx >= 0){ state.items.splice(idx, 1); }
+    else {
+      for (i = 0; i < PRESETS.length; i++){
+        if (PRESETS[i].id === id){
+          state.items.push({ id: PRESETS[i].id, emoji: PRESETS[i].emoji, name: PRESETS[i].name, amount: PRESETS[i].amount });
+          break;
+        }
+      }
+    }
+    renderPresets();
+    renderItems();
+    refresh();
+  }
+  function renderItems(){
+    var list = $('itemList'), html = '', i;
+    for (i = 0; i < state.items.length; i++){
+      var it = state.items[i];
+      html += '<div class="item-row" data-idx="' + i + '">'
+        + '<span class="ie" aria-hidden="true">' + it.emoji + '</span>'
+        + '<span class="in" title="' + esc(it.name) + '">' + esc(it.name) + '</span>'
+        + '<span class="iwrap"><input type="number" class="item-amount" min="0" max="100000000" step="100" inputmode="numeric" value="' + Math.round(it.amount) + '" aria-label="' + esc(it.name) + ' 월 금액(원)"><span class="unit">원</span></span>'
+        + '<button type="button" class="item-del" aria-label="' + esc(it.name) + ' 삭제">×</button>'
+        + '</div>';
+    }
+    list.innerHTML = html;
+    $('emptyNote').hidden = state.items.length > 0;
+  }
+  function renderRateUI(){
+    var r = state.rate;
+    $('rateBig').innerHTML = '연 ' + fmtRate(r) + '%<small>가정 수익률</small>';
+    var sliderVal = Math.max(3, Math.min(8, r));
+    if (num($('rateSlider').value) !== sliderVal) $('rateSlider').value = sliderVal;
+    if (document.activeElement !== $('rateNum')) $('rateNum').value = fmtRate(r);
+    var chips = document.querySelectorAll('.mini-chip[data-rate]');
+    for (var i = 0; i < chips.length; i++){
+      var cr = parseFloat(chips[i].getAttribute('data-rate'));
+      chips[i].setAttribute('aria-pressed', Math.abs(cr - r) < 0.05 ? 'true' : 'false');
+    }
+  }
+  function renderResults(c){
+    for (var i = 0; i < c.rows.length; i++){
+      var row = c.rows[i];
+      $('tv' + row.year).textContent = manWon(row.fv);
+      $('ts' + row.year).innerHTML = '원금 ' + manWon(row.principal) + '<br><b>+ ' + manWon(row.gain) + '</b> 수익';
+    }
+  }
+  function renderReceipt(c){
+    var ord = orderNumber(c.total);
+    var dstr = todayStr();
+    $('rOrder').textContent = ord;
+    $('rDate').textContent = dstr;
+    $('rTotal').textContent = fmtWon(c.total);
+    $('rRateCap').textContent = '연 ' + fmtRate(c.rate) + '% 월 복리 가정';
+    var ih = '', i;
+    if (!c.items.length){
+      ih = '<div class="r-empty">— 담긴 항목이 없습니다 —</div>';
+    } else {
+      for (i = 0; i < c.items.length; i++){
+        var it = c.items[i];
+        ih += '<div class="r-item"><span class="rin">' + it.emoji + ' ' + esc(it.name) + '</span><span class="rdots"></span><span class="ramt">' + fmtWon(it.amount) + '</span></div>';
+      }
+    }
+    $('rItems').innerHTML = ih;
+
+    var fh = '';
+    for (i = 0; i < c.rows.length; i++){
+      var r = c.rows[i];
+      var cls = r.year === 10 ? ' big' : (r.year === 20 ? ' big2' : '');
+      fh += '<div class="r-frow' + cls + '"><span>' + r.year + '년 뒤</span><span>' + fmtWon(r.fv) + '</span></div>';
+    }
+    $('rFuture').innerHTML = fh;
+    $('rPrincipal').textContent = fmtWon(c.rows[2].principal);
+    $('rGain').textContent = fmtWon(c.rows[2].gain);
+
+    var seed = seedFromOrder(ord);
+    var bars = barsFromSeed(seed, 44);
+    var totalUnits = 0;
+    for (i = 0; i < bars.length; i++) totalUnits += bars[i][0] + bars[i][1];
+    var bh = '';
+    for (i = 0; i < bars.length; i++){
+      bh += '<i style="width:' + (bars[i][0] / totalUnits * 100).toFixed(3) + '%;margin-right:' + (bars[i][1] / totalUnits * 100).toFixed(3) + '%"></i>';
+    }
+    $('rBarcode').innerHTML = bh;
+    $('rBarcodeNum').textContent = '* ' + ord + ' *';
+  }
+
+  function refresh(){
+    var c = calcAll();
+    renderRateUI();
+    renderResults(c);
+    renderReceipt(c);
+    return c;
+  }
+
+  /* ── 수익률 조작 ── */
+  function setRate(v, fromSlider){
+    v = Math.max(0, Math.min(20, Math.round(num(v) * 10) / 10));
+    state.rate = v;
+    if (!fromSlider) $('rateSlider').value = Math.max(3, Math.min(8, v));
+    refresh();
+  }
+
+  /* ── PNG 캔버스 렌더 ── */
+  function roundRect(ctx, x, y, w, h, r){
+    r = Math.min(r, w/2, h/2);
+    ctx.beginPath();
+    ctx.moveTo(x+r, y);
+    ctx.arcTo(x+w, y, x+w, y+h, r);
+    ctx.arcTo(x+w, y+h, x, y+h, r);
+    ctx.arcTo(x, y+h, x, y, r);
+    ctx.arcTo(x, y, x+w, y, r);
+    ctx.closePath();
+  }
+  function sans(size, weight){
+    return (weight || 700) + ' ' + size + 'px "Pretendard Variable",Pretendard,"Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
+  }
+  function mono(size, weight){
+    return (weight || 500) + ' ' + size + 'px "Noto Sans Mono CJK KR","D2Coding","Menlo","Consolas",monospace';
+  }
+  function truncCtx(ctx, text, maxW){
+    if (ctx.measureText(text).width <= maxW) return text;
+    var t = text;
+    while (t.length > 1 && ctx.measureText(t + '…').width > maxW) t = t.slice(0, -1);
+    return t + '…';
+  }
+  function drawReceiptCanvas(scale){
+    scale = scale || 2;
+    var c = calcAll();
+    var items = c.items;
+    var W = 720, MX = 36, PW = W - MX * 2, paperTop = 44;
+    var PT = 30; /* paper top padding */
+
+    var itemH = 44, futH = 46, hrH = 24, prinH = 36;
+    var itemsH = items.length ? items.length * itemH : 46;
+    var headerH = 122, metaH = 34, totalH = 48, capH = 38, futBlock = 4 * futH, prinBlock = 2 * prinH + 6;
+    var barcodeH = 86, footH = 128, zig = 14;
+    var bodyH = PT + headerH + metaH + hrH + itemsH + hrH + totalH + 14 + capH + futBlock + 12 + hrH + prinBlock + 10 + barcodeH + footH + 26;
+    var H = paperTop + bodyH + zig + 44;
+
+    var canvas = document.createElement('canvas');
+    canvas.width = Math.round(W * scale);
+    canvas.height = Math.round(H * scale);
+    var ctx = canvas.getContext('2d');
+    ctx.scale(scale, scale);
+    ctx.textBaseline = 'alphabetic';
+
+    /* 배경 */
+    var g = ctx.createLinearGradient(0, 0, W, H);
+    g.addColorStop(0, '#071a17'); g.addColorStop(0.55, '#0e2c26'); g.addColorStop(1, '#081d19');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    var rg = ctx.createRadialGradient(W/2, 90, 10, W/2, 90, 460);
+    rg.addColorStop(0, 'rgba(45,212,191,.20)'); rg.addColorStop(1, 'rgba(45,212,191,0)');
+    ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H);
+
+    /* 종이 */
+    var paper = '#fbfaf2', ink = '#1b1a17', softInk = '#57534e', red = 'rgba(200,30,30,.84)';
+    ctx.save();
+    ctx.shadowColor = 'rgba(0,0,0,.5)'; ctx.shadowBlur = 34; ctx.shadowOffsetY = 16;
+    ctx.fillStyle = paper; roundRect(ctx, MX, paperTop, PW, bodyH, 5); ctx.fill();
+    ctx.restore();
+    /* 톱니 하단 */
+    ctx.fillStyle = paper;
+    for (var tx = MX; tx < MX + PW - 1; tx += 16){
+      var tw = Math.min(16, MX + PW - tx);
+      ctx.beginPath(); ctx.moveTo(tx, paperTop + bodyH - 1); ctx.lineTo(tx + tw/2, paperTop + bodyH + zig); ctx.lineTo(tx + tw, paperTop + bodyH - 1); ctx.closePath(); ctx.fill();
+    }
+
+    var padX = 18, L = MX + padX, R = MX + PW - padX;
+    var y = paperTop + PT + 40;
+
+    /* 헤더 */
+    ctx.textAlign = 'center'; ctx.fillStyle = ink;
+    ctx.font = sans(30, 900); ctx.fillText('☠', W/2, y - 14);
+    ctx.font = sans(33, 900); ctx.fillText('미 래 영 수 증', W/2, y + 30);
+    ctx.fillStyle = softInk; ctx.font = mono(13, 500); ctx.fillText('SUB-ZOMBIE RECEIPT · 발행처: 미래의 나', W/2, y + 54);
+    y = paperTop + PT + headerH;
+
+    /* 메타 */
+    var ord = orderNumber(c.total), dstr = todayStr();
+    ctx.textAlign = 'left'; ctx.fillStyle = ink; ctx.font = mono(15, 600);
+    ctx.fillText('주문번호 ' + ord, L, y);
+    ctx.textAlign = 'right'; ctx.font = mono(15, 500); ctx.fillStyle = softInk;
+    ctx.fillText(dstr, R, y);
+    y += 12;
+    function hr(dashed, strong){
+      ctx.save(); ctx.strokeStyle = ink; ctx.lineWidth = strong ? 1.8 : 1.2;
+      if (dashed) ctx.setLineDash([5, 4]);
+      ctx.beginPath(); ctx.moveTo(L, y); ctx.lineTo(R, y); ctx.stroke(); ctx.restore();
+      y += hrH;
+    }
+    hr(false, true);
+
+    /* 항목 */
+    ctx.textAlign = 'left'; ctx.fillStyle = ink;
+    if (!items.length){
+      ctx.textAlign = 'center'; ctx.font = mono(17, 500); ctx.fillStyle = softInk;
+      ctx.fillText('— 담긴 항목이 없습니다 —', W/2, y + 22);
+      y += 46;
+    } else {
+      for (var i = 0; i < items.length; i++){
+        var it = items[i];
+        ctx.font = mono(19, 600); ctx.textAlign = 'left'; ctx.fillStyle = ink;
+        var nm = truncCtx(ctx, it.emoji + ' ' + it.name, PW - padX * 2 - 140);
+        ctx.fillText(nm, L, y);
+        var nmW = ctx.measureText(nm).width;
+        var amt = fmtWon(it.amount);
+        ctx.font = mono(19, 700); ctx.textAlign = 'right';
+        ctx.fillText(amt, R, y);
+        var amtW = ctx.measureText(amt).width;
+        /* 점선 리더 */
+        ctx.fillStyle = '#a8a29e';
+        var dx = L + nmW + 10, dxEnd = R - amtW - 10;
+        while (dx < dxEnd){ ctx.beginPath(); ctx.arc(dx, y - 5, 1.6, 0, Math.PI * 2); ctx.fill(); dx += 9; }
+        ctx.fillStyle = ink;
+        y += itemH;
+      }
+    }
+    y -= 6;
+    hr(false, true);
+
+    /* 월 합계 */
+    ctx.textAlign = 'left'; ctx.fillStyle = ink; ctx.font = mono(23, 800);
+    ctx.fillText('월 합계', L, y + 16);
+    ctx.textAlign = 'right'; ctx.font = mono(27, 800);
+    ctx.fillText(fmtWon(c.total), R, y + 16);
+    y += totalH + 10;
+    hr(true, false);
+
+    /* 놓친 미래 자산 캡션 */
+    ctx.textAlign = 'left'; ctx.fillStyle = ink; ctx.font = sans(20, 800);
+    ctx.fillText('놓친 미래 자산', L, y + 12);
+    ctx.textAlign = 'right'; ctx.fillStyle = softInk; ctx.font = mono(13, 500);
+    ctx.fillText('연 ' + fmtRate(c.rate) + '% 월 복리 가정', R, y + 12);
+    y += capH;
+
+    /* 미래 행 */
+    var futStartY = y;
+    for (var k = 0; k < c.rows.length; k++){
+      var r = c.rows[k];
+      var big = r.year === 10, big2 = r.year === 20;
+      if (big){
+        ctx.fillStyle = 'rgba(245,158,11,.20)';
+        roundRect(ctx, L - 8, y - 1, (R - L) + 16, futH - 8, 6); ctx.fill();
+      }
+      ctx.textAlign = 'left'; ctx.fillStyle = ink;
+      ctx.font = mono(big ? 23 : (big2 ? 21 : 18), big || big2 ? 800 : 600);
+      ctx.fillText(r.year + '년 뒤', L + (big ? 2 : 0), y + (big ? 27 : 25));
+      ctx.textAlign = 'right';
+      ctx.fillStyle = big2 ? '#0f766e' : ink;
+      ctx.font = mono(big ? 24 : (big2 ? 22 : 19), big || big2 ? 800 : 600);
+      ctx.fillText(fmtWon(r.fv), R, y + (big ? 27 : 25));
+      y += futH;
+    }
+    y += 6;
+
+    /* 도장 */
+    ctx.save();
+    ctx.translate(L + 178, futStartY + 90);
+    ctx.rotate(-0.2);
+    ctx.strokeStyle = red; ctx.lineWidth = 4;
+    roundRect(ctx, -74, -44, 148, 88, 10); ctx.stroke();
+    ctx.lineWidth = 1.4; roundRect(ctx, -66, -36, 132, 72, 7); ctx.stroke();
+    ctx.fillStyle = red; ctx.textAlign = 'center';
+    ctx.font = sans(9, 700); ctx.fillText('M I S S E D   F U T U R E', 0, -23);
+    ctx.font = sans(24, 900); ctx.fillText('놓친', 0, 3);
+    ctx.fillText('미래 자산', 0, 28);
+    ctx.restore();
+
+    hr(true, false);
+
+    /* 10년 원금·수익 */
+    var r10 = c.rows[2];
+    ctx.textAlign = 'left'; ctx.fillStyle = ink; ctx.font = mono(17, 500);
+    ctx.fillText('10년 원금', L, y + 14);
+    ctx.textAlign = 'right'; ctx.font = mono(18, 700);
+    ctx.fillText(fmtWon(r10.principal), R, y + 14);
+    y += prinH;
+    ctx.textAlign = 'left'; ctx.font = mono(17, 500);
+    ctx.fillText('10년 놓친 수익', L, y + 14);
+    ctx.textAlign = 'right'; ctx.font = mono(19, 800); ctx.fillStyle = '#b45309';
+    ctx.fillText('+ ' + fmtWon(r10.gain), R, y + 14);
+    ctx.fillStyle = ink;
+    y += prinH + 4;
+    hr(false, true);
+
+    /* 바코드 */
+    var bars = barsFromSeed(seedFromOrder(ord), 46);
+    var units = 0, bi;
+    for (bi = 0; bi < bars.length; bi++) units += bars[bi][0] + bars[bi][1];
+    var barW = Math.min(340, PW - padX * 2), unitW = barW / units;
+    var bx = W/2 - barW / 2, bh = 44;
+    ctx.fillStyle = ink;
+    for (bi = 0; bi < bars.length; bi++){
+      var w = bars[bi][0] * unitW;
+      ctx.fillRect(bx, y + 4, Math.max(1, w - 1), bh);
+      bx += (bars[bi][0] + bars[bi][1]) * unitW;
+    }
+    y += bh + 14;
+    ctx.textAlign = 'center'; ctx.fillStyle = softInk; ctx.font = mono(13, 500);
+    ctx.fillText('* ' + ord + ' *', W/2, y + 8);
+    y += 24;
+
+    /* 꼬리말 */
+    ctx.fillStyle = softInk; ctx.font = mono(15, 500);
+    ctx.fillText('이 영수증은 미래의 당신이 발행했습니다.', W/2, y + 14);
+    ctx.fillText('지금 알면, 아낄 수 있습니다.', W/2, y + 36);
+    ctx.fillStyle = '#0f766e'; ctx.font = sans(18, 800);
+    ctx.fillText('yunhaer.com/sub-zombie-receipt', W/2, y + 64);
+    ctx.fillStyle = '#78716c'; ctx.font = sans(11, 500);
+    ctx.fillText('※ 가정치 기반 단순 복리 시뮬레이션 · 투자 수익률 보장 아님', W/2, y + 86);
+    ctx.fillText('투자 권유가 아니며 실제 결과는 달라질 수 있습니다.', W/2, y + 102);
+
+    return canvas;
+  }
+
+  /* ── 저장·복사 ── */
+  function downloadCanvas(canvas, filename){
+    function doDownload(blob){
+      if (!blob){ toast('이미지 생성에 실패했어요'); return; }
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url; a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 2000);
+      toast('🖼 PNG 영수증을 저장했어요');
+    }
+    if (canvas.toBlob) canvas.toBlob(doDownload, 'image/png');
+    else {
+      var a2 = document.createElement('a');
+      a2.href = canvas.toDataURL('image/png'); a2.download = filename;
+      document.body.appendChild(a2); a2.click(); a2.remove(); toast('🖼 PNG 영수증을 저장했어요');
+    }
+  }
+  function savePng(){
+    var cv = drawReceiptCanvas(2);
+    var d = new Date();
+    function p(x){ return (x < 10 ? '0' : '') + x; }
+    var c = calcAll();
+    downloadCanvas(cv, '미래영수증_' + d.getFullYear() + p(d.getMonth()+1) + p(d.getDate()) + '_' + Math.round(c.total) + '원.png');
+  }
+  function legacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly','');
+    ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.focus(); ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    ta.remove();
+    return ok;
+  }
+  function copyResult(){
+    var text = buildCopyText();
+    function ok(){ toast('📋 결과를 복사했어요'); }
+    function fail(){ toast('복사에 실패했어요. 길게 눌러 복사해 주세요'); }
+    if (navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(ok, function(){ legacyCopy(text) ? ok() : fail(); });
+    } else {
+      legacyCopy(text) ? ok() : fail();
+    }
+  }
+  var toastTimer = null;
+  function toast(msg){
+    var el = $('toast');
+    el.textContent = msg; el.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2200);
+  }
+
+  /* ── 이벤트 연결 ── */
+  $('itemList').addEventListener('input', function(ev){
+    var inp = ev.target;
+    if (!inp.classList || !inp.classList.contains('item-amount')) return;
+    var row = inp.closest ? inp.closest('.item-row') : null;
+    if (!row) return;
+    var idx = parseInt(row.getAttribute('data-idx'), 10);
+    if (!state.items[idx]) return;
+    var v = Math.max(0, Math.min(100000000, num(inp.value, 0)));
+    state.items[idx].amount = v;
+    refresh();
+  });
+  $('itemList').addEventListener('click', function(ev){
+    var btn = ev.target.closest ? ev.target.closest('.item-del') : null;
+    if (!btn) return;
+    var row = btn.closest('.item-row');
+    if (!row) return;
+    var idx = parseInt(row.getAttribute('data-idx'), 10);
+    if (state.items[idx]) state.items.splice(idx, 1);
+    renderPresets(); renderItems(); refresh();
+  });
+  $('addForm').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var nameEl = $('customName'), amtEl = $('customAmount');
+    var name = (nameEl.value || '').trim();
+    var amount = Math.max(0, Math.min(100000000, Math.round(num(amtEl.value, 0))));
+    if (!name){ toast('항목 이름을 입력해 주세요'); nameEl.focus(); return; }
+    if (amount <= 0){ toast('월 금액을 1원 이상 입력해 주세요'); amtEl.focus(); return; }
+    state.items.push({ id:'c' + (customSeq++), emoji:'🧾', name:name.slice(0, 24), amount:amount });
+    nameEl.value = ''; amtEl.value = '';
+    renderItems(); refresh();
+    toast('「' + name.slice(0, 24) + '」 항목을 담았어요');
+  });
+  $('rateSlider').addEventListener('input', function(){
+    setRate($('rateSlider').value, true);
+  });
+  $('rateNum').addEventListener('input', function(){
+    if ($('rateNum').value === '') return;
+    setRate($('rateNum').value, false);
+  });
+  $('rateNum').addEventListener('blur', function(){
+    if ($('rateNum').value === '') { setRate(0, false); }
+    $('rateNum').value = fmtRate(state.rate);
+  });
+  var rateChips = document.querySelectorAll('.mini-chip[data-rate]');
+  for (var ci = 0; ci < rateChips.length; ci++){
+    rateChips[ci].addEventListener('click', function(){
+      setRate(this.getAttribute('data-rate'), false);
+    });
+  }
+  $('savePngBtn').addEventListener('click', savePng);
+  $('copyBtn').addEventListener('click', copyResult);
+
+  /* 초기 렌더 */
+  renderPresets();
+  renderItems();
+  refresh();
+
+  /* 테스트/검증용 노출 */
+  window.__subZombie = {
+    fvMonthly: fvMonthly,
+    calcAll: calcAll,
+    setRate: setRate,
+    buildCopyText: buildCopyText,
+    drawReceiptCanvas: drawReceiptCanvas,
+    barsFromSeed: barsFromSeed,
+    orderNumber: orderNumber,
+    state: state,
+    PRESETS: PRESETS
+  };
+})();
+</script>
+</body>
+</html>
